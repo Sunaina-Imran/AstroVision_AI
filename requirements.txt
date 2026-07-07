@@ -1,0 +1,10 @@
+# AstroVision AI — Training Pipeline Dependencies
+# Tested with Python 3.10+ and Google Colab's default runtime.
+
+tensorflow==2.15.0
+numpy==1.26.4
+pandas==2.1.4
+matplotlib==3.8.2
+scikit-learn==1.4.0
+opencv-python==4.9.0.80
+seaborn==0.13.2

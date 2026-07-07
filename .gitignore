@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.Python
+env/
+venv/
+.venv/
+ENV/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# Dataset images (large binary files — add manually or via Git LFS)
+dataset/images_E_S_SB_227x227_a_03/images_E_S_SB_227x227_a_03_train/
+dataset/images_E_S_SB_227x227_a_03/images_E_S_SB_227x227_a_03_test/
+
+# Trained model files (large — consider Git LFS)
+models/*.keras
+models/*.h5
+models/*.pb
+models/saved_model/
+
+# Output artifacts
+outputs/embeddings/*.npy
+outputs/embeddings/*.json
+outputs/logs/**/*.csv
+outputs/logs/**/tensorboard/
+outputs/metrics/*.json
+outputs/metrics/*.csv
+outputs/metrics/*.md
+outputs/plots/*.png
+
+# Keep empty output directories tracked
+!outputs/embeddings/.gitkeep
+!outputs/logs/.gitkeep
+!outputs/metrics/.gitkeep
+!outputs/plots/.gitkeep
+!models/.gitkeep
+!notebooks/.gitkeep
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.*
+
+# TensorBoard logs
+tensorboard_logs/
+
+# OS
+desktop.ini
